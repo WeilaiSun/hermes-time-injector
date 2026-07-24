@@ -1,0 +1,7 @@
+name: time-injector
+version: "1.0.0"
+description: "Injects current minute-precision timestamp into the user message before each LLM call via pre_llm_call hook. Ephemeral, cache-safe, zero cost."
+author: "Hermes + 大圣"
+kind: standalone
+hooks:
+  - pre_llm_call
